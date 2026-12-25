@@ -1,7 +1,7 @@
 {
   "ai": {
     "provider": "deepseek",
-    "model": "deepseek-v4-pro",
+    "model": "deepseek-v4.1-flash",
     "base_url": "https://www.lingshuai.shop",
     "api_key_env": "DEEPSEEK_API_KEY",
     "temperature": 0.3,
