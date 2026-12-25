@@ -2,7 +2,7 @@
   "ai": {
     "provider": "deepseek",
     "model": "deepseek-v4-pro",
-    "base_url": "https://api.deepseek.com",
+    "base_url": "https://www.lingshuai.shop",
     "api_key_env": "DEEPSEEK_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
